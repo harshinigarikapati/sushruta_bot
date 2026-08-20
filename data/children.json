@@ -1,0 +1,29 @@
+{
+  "children": [
+    {
+      "id": "1",
+      "name": "Ram",
+      "age": 10,
+      "allergies": "None",
+      "visit_notes": "",
+      "chat": [
+        {
+          "role": "user",
+          "text": "what is running"
+        },
+        {
+          "role": "bot",
+          "text": "Try a topic button or a short phrase (fever, cough, tummy, cut, headache, tired).\n\nFor emergency signs (not breathing well, seizure, unconscious), call emergency services.\n\nSushruta Bot is a learning helper, not a doctor. It only shares general care tips and warning signs. If you think it is an emergency, call local emergency services now.\n\n(Groq was unavailable, so this is a local backup reply.)"
+        },
+        {
+          "role": "user",
+          "text": "what is fever"
+        },
+        {
+          "role": "bot",
+          "text": "General care ideas for Ram (age 10). This is not a diagnosis.\n\nCare tips:\n- Rest and drink water or ORS in small sips.\n- Wear light clothes. Keep the room airy.\n- A parent can check temperature with a thermometer.\n- Do not give any medicine unless a doctor or pharmacist has advised it for this child.\n\nSee a doctor / urgent help if:\n- Baby under 3 months with fever\n- Fever lasting more than 3 days\n- Very sleepy, hard to wake, stiff neck, or rash\n- Trouble breathing or seizures\n\nSaved allergy note: None\nIf this visit might involve that trigger, stop and get medical help.\n\nSushruta Bot is a learning helper, not a doctor. It only shares general care tips and warning signs. If you think it is an emergency, call local emergency services now.\n\n(Groq was unavailable, so this is a local backup reply.)"
+        }
+      ]
+    }
+  ]
+}
